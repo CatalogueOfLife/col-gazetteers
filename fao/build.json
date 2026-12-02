@@ -1,6 +1,6 @@
 {
   "prefix": "fao",
-  "built_at": "2026-11-02T05:07:12+00:00",
+  "built_at": "2026-12-02T05:16:43+00:00",
   "crs": "EPSG:4326",
   "simplify_tolerance": 0.005,
   "feature_count": 348,
@@ -11,15 +11,17 @@
       "name": "fifao:FAO_AREAS_NOCOASTLINE (FAO Major Fishing Areas, all levels, endorsed)",
       "url": "https://www.fao.org/fishery/geoserver/fifao/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=fifao:FAO_AREAS_NOCOASTLINE&CQL_FILTER=F_STATUS%3D%27endorsed%27%20AND%20NAME_EN%3C%3E%27%27&outputFormat=application/json",
       "filename": "FAO_AREAS_NOCOASTLINE.geojson",
-      "downloaded_at": "2026-11-02T05:07:12+00:00",
+      "downloaded_at": "2026-12-02T05:16:42+00:00",
       "size_bytes": 3220831,
-      "md5": "ace6a66e1183befd41c82675476f6644",
-      "sha256": "59a98235cccdefd3bf47a88b17cb25c4fb08638fdc70ad471ecef4d2a6b4172c"
+      "md5": "b40991f806ec38bbab59bb5913fb6649",
+      "sha256": "016743ab63e96229b6fadac9129443f36e0f61fbef6107110c51ea617994c2df"
     }
   ],
   "tools": {
     "ogr2ogr": "GDAL 3.12.2 \"Chicoutimi\", released 2026/02/03",
-    "python": "3.13.17",
-    "build_script_commit": "18d6579e5"
+    "shapely": "2.2.0",
+    "geos": "3.14.1",
+    "python": "3.13.18",
+    "build_script_commit": "e704ec8b3"
   }
 }

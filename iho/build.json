@@ -1,6 +1,6 @@
 {
   "prefix": "iho",
-  "built_at": "2026-11-02T05:11:56+00:00",
+  "built_at": "2026-12-02T05:21:41+00:00",
   "crs": "EPSG:4326",
   "simplify_tolerance": 0.005,
   "feature_count": 101,
@@ -11,16 +11,18 @@
       "name": "MarineRegions:iho (IHO Sea Areas v3 via WFS)",
       "url": "https://geo.vliz.be/geoserver/MarineRegions/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=MarineRegions:iho&outputFormat=application/json",
       "filename": "iho.geojson",
-      "downloaded_at": "2026-11-02T05:09:06+00:00",
+      "downloaded_at": "2026-12-02T05:19:29+00:00",
       "size_bytes": 247429239,
-      "md5": "9246b81dd4efb8c56324588309e65e1f",
-      "sha256": "741755d5b654da389abd6aa16ba5c278b30d01a156d6a15a17e808ab14bda168",
+      "md5": "73632c1f1c7c363cca448d63cd7fe941",
+      "sha256": "ee45b40734300f99511a641b4aa5a313ae81c9e9bcc10f59cfec1b77abfb6d1f",
       "upstream_version": "v3"
     }
   ],
   "tools": {
     "ogr2ogr": "GDAL 3.12.2 \"Chicoutimi\", released 2026/02/03",
-    "python": "3.13.17",
-    "build_script_commit": "18d6579e5"
+    "shapely": "2.2.0",
+    "geos": "3.14.1",
+    "python": "3.13.18",
+    "build_script_commit": "e704ec8b3"
   }
 }
